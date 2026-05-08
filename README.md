@@ -1,0 +1,2 @@
+# minimal-loading-animation
+dsc
