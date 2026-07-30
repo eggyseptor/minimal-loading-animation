@@ -12,3 +12,12 @@ If a calculation is repeated at least twice, ignore the rule above and declare i
 If you are sure you need a new variable, name it after the next free alphabet letter, no 2 symbol names.
 Optimise your code even if it will cost a few symbols more.
 ALWAYS avoid repeated strings, replace something like "======" with printf "%*s" "6" "=", i know thats not better for optimisation but plain string is just uglier.
+
+
+
+info:
+35 frames bar journey with the length of 35 between the ends exclusively
+speed of one full bar move being 0.105s
+bar length 7
+bar color the same as edge color
+spinner changes his direction clockwise every 3 frame
