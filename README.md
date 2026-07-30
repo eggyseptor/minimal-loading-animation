@@ -16,7 +16,7 @@ ALWAYS avoid repeated strings, replace something like "======" with printf "%*s"
 
 
 info:
-35 frames bar journey with the length of 35 between the ends exclusively
+track_length+bar_length frames bar journey with the length of 35 between the ends exclusively
 speed of one full bar move being 0.105s
 bar length 7
 bar color the same as edge color
